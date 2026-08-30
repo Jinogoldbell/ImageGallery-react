@@ -1,0 +1,43 @@
+.image-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e5e5;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.image-card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.image-card__img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+}
+
+.image-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px;
+}
+
+.image-card__title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #171717;
+}
+
+.image-card__description {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: #6b6b6b;
+}
